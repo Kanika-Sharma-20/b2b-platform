@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Waste AI</title>
+<style>
+body {background:#0f172a;color:white;font-family:Arial;padding:20px;}
+input,button{padding:10px;margin:5px;width:250px;}
+button{background:#38bdf8;border:none;}
+.card{background:#1e293b;padding:10px;margin:10px;}
+</style>
+</head>
+
+<body>
+
+<h2>🌍 Waste Matcher</h2>
+
+<input id="company" placeholder="Company">
+<input id="type" placeholder="supply/demand">
+<input id="material" placeholder="material">
+<input id="quantity" placeholder="quantity">
+<input id="city" placeholder="city">
+<input id="lat" placeholder="lat">
+<input id="lon" placeholder="lon">
+<input id="price" placeholder="price">
+
+<button onclick="add()">Add Listing</button>
+<button onclick="match()">Find Matches</button>
+<button onclick="deal()">Create Deal</button>
+
+<br><br>
+<a href="/dashboard">Impact Dashboard</a> |
+<a href="/admin">Admin</a> |
+<a href="/logout">Logout</a>
+
+<div id="output"></div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
